@@ -1,0 +1,23 @@
+{
+  "name": "cab_booking_agent",
+  "version": "1.0.0",
+  "description": "Cab Booking Assistant - Ola Maps MCP server + app",
+  "type": "module",
+  "main": "ola-maps-mcp.js",
+  "scripts": {
+    "start": "node ./ola-maps-mcp.js",
+    "mcp": "node ./ola-maps-mcp.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
